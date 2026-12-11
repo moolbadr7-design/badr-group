@@ -1,1 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini boo | بيانات التواصل والروابط الرسمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f5f2;
+      --card: #ffffff;
+      --text: #1f242d;
+      --muted: #5c6470;
+      --accent: #e11d48;
+      --accent-soft: #ffe4e6;
+      --whatsapp: #16a34a;
+      --facebook: #1877f2;
+      --tiktok: #111827;
+      --maps: #ea4335;
+      --cash: #d97706;
+      --border: #ece7e2;
+      --shadow: 0 10px 25px rgba(17, 24, 39, 0.06);
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Cairo", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #fff1f2 0%, var(--bg) 45%, #f3efe9 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin: 18px 4px 8px;
+    }
+
+    .card-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .card-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(17, 24, 39, 0.1);
+    }
+
+    .card-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+      color: #fff;
+    }
+
+    .bg-wa { background: var(--whatsapp); }
+    .bg-phone { background: var(--accent); }
+    .bg-cash { background: var(--cash); }
+    .bg-fb { background: var(--facebook); }
+    .bg-tt { background: var(--tiktok); }
+    .bg-map { background: var(--maps); }
+
+    .info strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .info span {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      direction: ltr;
+      text-align: right;
+    }
+
+    .info span.ar-text {
+      direction: rtl;
+    }
+
+    .action-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 10px;
+      background: #f3f4f6;
+      color: var(--text);
+      white-space: nowrap;
+      border: none;
+      cursor: pointer;
+      }
+
+    .action-tag.copied {
+      background: #dcfce7;
+      color: #15803d;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">بيانات التواصل والروابط الرسمية</div>
+      <h1 class="brand">Mini boo</h1>
+      <p class="subtitle">الباجور - شارع النبايعة - بجوار مول بدر</p>
+    </header>
+
+    <div class="section-title">التواصل والطلبات</div>
+
+    <a class="card-link" href="https://wa.me/201097525620" target="_blank" rel="noopener">
+      <div class="card-right">
+        <div class="icon bg-wa">💬</div>
+        <div class="info">
+          <strong>واتساب المبيعات المباشر</strong>
+          <span>01097525620</span>
+        </div>
+      </div>
+      <span class="action-tag">مراسلة</span>
+    </a>
+
+    <a class="card-link" href="tel:01097525620">
+      <div class="card-right">
+        <div class="icon bg-phone">📞</div>
+        <div class="info">
+          <strong>اتصال المبيعات</strong>
+          <span>01097525620</span>
+        </div>
+      </div>
+      <span class="action-tag">اتصال</span>
+    </a>
+
+    <a class="card-link" href="tel:01018412613">
+      <div class="card-right">
+        <div class="icon bg-phone">🚚</div>
+        <div class="info">
+          <strong>رقم التوصيل</strong>
+          <span>01018412613</span>
+        </div>
+      </div>
+      <span class="action-tag">اتصال</span>
+    </a>
+
+    <div class="section-title">التحويلات المالية (كاش)</div>
+
+    <div class="card-link" onclick="copyCash()">
+      <div class="card-right">
+        <div class="icon bg-cash">💸</div>
+        <div class="info">
+          <strong>الرقم المعتمد للتحويل</strong>
+          <span id="cashNumber">01042334114</span>
+        </div>
+      </div>
+      <button type="button" class="action-tag" id="copyBtn">نسخ الرقم</button>
+    </div>
+
+    <div class="section-title">الصفحات الرسمية والموقع</div>
+
+    <a class="card-link" href="https://www.facebook.com/share/1Jh4YrfCao/?mibextid=wwXIfr" target="_blank" rel="noopener">
+      <div class="card-right">
+        <div class="icon bg-fb">f</div>
+        <div class="info">
+          <strong>صفحة فيسبوك الرسمية</strong>
+          <span class="ar-text">تابع أحدث العروض والمنتجات</span>
+        </div>
+      </div>
+      <span class="action-tag">فتح</span>
+    </a>
+
+    <a class="card-link" href="https://www.tiktok.com/@mlnlboo?_r=1&_t=ZS-9C7Vis5PBZP" target="_blank" rel="noopener">
+      <div class="card-right">
+        <div class="icon bg-tt">🎵</div>
+        <div class="info">
+          <strong>حساب تيك توك</strong>
+          <span>@mlnlboo</span>
+        </div>
+      </div>
+      <span class="action-tag">فتح</span>
+    </a>
+
+    <a class="card-link" href="https://maps.app.goo.gl/gifdziEAFexgzh1a6?g_st=awb" target="_blank" rel="noopener">
+      <div class="card-right">
+        <div class="icon bg-map">📍</div>
+        <div class="info">
+          <strong>موقعنا على الخريطة</strong>
+          <span class="ar-text">الباجور - شارع النبايعة - بجوار مول بدر</span>
+        </div>
+      </div>
+      <span class="action-tag">الاتجاهات</span>
+    </a>
+
+    <footer class="footer">
+      Mini boo &copy; 2026
+    </footer>
+  </main>
+
+  <script>
+    function copyCash() {
+      const num = document.getElementById("cashNumber").innerText.trim();
+      const btn = document.getElementById("copyBtn");
+      navigator.clipboard.writeText(num).then(() => {
+        btn.innerText = "تم النسخ ✓";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.innerText = "نسخ الرقم";
+          btn.classList.remove("copied");
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
